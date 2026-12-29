@@ -1,0 +1,49 @@
+<div class="row">
+  <div class="col-md-12">
+    <div id="message"></div>
+    <div class="panel panel-primary">
+      <header class="panel-heading">
+        <div class="h5">
+          <i class="fa fa-user mr5"></i>
+          <b><?= isset($head) ? $head : ''; ?></b>
+        </div>
+      </header>
+
+      <!-- box-body -->
+      <div class="panel-body">
+        <form id="formID" role="form" action="" method="post">
+          <input type="hidden" name="<?php echo $this->security->get_csrf_token_name(); ?>" value="<?php echo $this->security->get_csrf_hash(); ?>" />
+          <div class="row">
+            <div class="col-md-12">
+              <div class="form-group <?php echo form_error('nomor') ? 'has-error' : null; ?>">
+                <?php
+                echo form_label('Nomor Urut', 'nomor');
+                $data = array('class' => 'form-control', 'name' => 'nomor', 'id' => 'nomor', 'type' => 'text', 'value' => set_value('nomor', $record->nomor));
+                echo form_input($data);
+                echo form_error('nomor') ? form_error('nomor', '<p class="help-block">', '</p>') : '';
+                ?>
+              </div>
+            </div>
+            <div class="col-md-12">
+              <div class="form-group <?php echo form_error('nama') ? 'has-error' : null; ?>">
+                <?php
+                echo form_label('Nama Calon', 'nama');
+                $data = array('class' => 'form-control', 'name' => 'nama', 'id' => 'nama', 'type' => 'text', 'value' => set_value('nama', $record->nama));
+                echo form_input($data);
+                echo form_error('nama') ? form_error('nama', '<p class="help-block">', '</p>') : '';
+                ?>
+              </div>
+            </div>
+          </div>
+          <div class="box-footer">
+            <button type="button" id="simpan" class="btn btn-sm btn-flat btn-success" onclick="save()"><i class="fa fa-save"></i> <span>Simpan</span></button>
+            <button type="button" id="simpan-keluar" class="btn btn-sm btn-flat btn-info" onclick="saveout();"><i class="fa fa-save"></i> <span>Simpan & Keluar</span></button>
+            <button type="reset" class="btn btn-sm btn-flat btn-warning"><i class="fa fa-refresh"></i> Reset</button>
+            <button type="button" class="btn btn-sm btn-flat btn-danger" onclick="back();"><i class="fa fa-close"></i> Keluar</button>
+          </div>
+        </form>
+      </div>
+      <!-- ./box-body -->
+    </div>
+  </div>
+</div>
