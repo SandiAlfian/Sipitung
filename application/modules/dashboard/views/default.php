@@ -3,7 +3,7 @@
 		<h1>DASHBOARD</h1>
 	</div>
 	<div class="col-md-12">
-		<div class="well">Assalamuaikum, Anda berada pada dashboard sistem informasi pilkada pasangan H.Saidi Mansur - Habib Idrus. Mari kita menangkan bersama.</div>
+		<div class="well">Assalamuaikum, Anda berada pada dashboard sistem informasi pilkada pasangan Fulan - Saifulan. Mari kita menangkan bersama.</div>
 	</div>
 	<div class="col-md-12 col-lg-4">
 		<section class="widget">
